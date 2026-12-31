@@ -1,0 +1,51 @@
+# The verification of docs/VERIFY.md on the machines of GitHub.
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  # The steps of scripts/verify.sh, without the copy: the tree is new and the cache of GitHub is not used, so that nothing
+  # of this project has been compiled before.
+  verify:
+    name: Text, build, tests, axioms, proof checkers
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+      - run: scripts/check_text.py
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: "false"
+          build: "true"
+          build-args: "ECGroups Challenge Tests"
+          use-github-cache: "false"
+          lake-package-directory: lean
+      - run: scripts/check_packages.py
+      # The first two fail if there is another axiom; the last one only prints the axioms of every result.
+      - run: cd lean && lake env lean Audit/Axioms.lean && lake env lean Audit/Tests.lean && lake env lean Audit.lean
+      - run: scripts/dependencies.py --check
+      - run: scripts/check_proofs.sh
+  # The same comparison made by Lake alone, which compiles the Challenge and the library in a sandbox.
+  comparator:
+    name: lake comparator --paranoid
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+      # Only Lean and the compiled Mathlib.
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: "false"
+          build: "false"
+          use-mathlib-cache: "true"
+          use-github-cache: "false"
+          lake-package-directory: lean
+      - run: scripts/check_packages.py
+      # The runners of GitHub forbid the user namespaces which bubblewrap needs (README of lean-action).
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - run: cd lean && lake comparator --paranoid

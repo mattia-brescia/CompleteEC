@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below, together with the paper."
+type: software
+title: "Complete existentially closed groups at successor cardinals: a formalization in Lean 4"
+version: 1.0.0
+authors:
+  - family-names: Brescia
+    given-names: Mattia
+    orcid: "https://orcid.org/0000-0003-0910-6445"
+abstract: >-
+  A complete formalization in Lean 4, with Mathlib, of the paper "Complete existentially closed groups at
+  successor cardinals" (arXiv:2612.00501). All the numbered results of the paper are proved, without
+  additional axioms, and the proofs are accepted by six proof checkers. The Lean code was written by Claude
+  (Anthropic) on the instructions of the author.
+keywords:
+  - Lean 4
+  - Mathlib
+  - formalization
+  - existentially closed groups
+  - complete groups
+  - set theory
+license: Apache-2.0
+repository-code: "https://github.com/mattia-brescia/CompleteEC"
+references:
+  - type: article
+    title: "Complete existentially closed groups at successor cardinals"
+    authors:
+      - family-names: Brescia
+        given-names: Mattia
+        orcid: "https://orcid.org/0000-0003-0910-6445"
+    year: 2026
+    url: "https://arxiv.org/abs/2612.00501"
+    identifiers:
+      - type: other
+        value: "arXiv:2612.00501"
+        description: "The paper which is formalized"
