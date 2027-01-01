@@ -1,13 +1,15 @@
 # Complete existentially closed groups at successor cardinals: a formalization in Lean 4
 
 [![CI](https://github.com/mattia-brescia/CompleteEC/actions/workflows/ci.yml/badge.svg)](https://github.com/mattia-brescia/CompleteEC/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25834860.svg)](https://doi.org/10.5281/zenodo.25834860)
 
 This repository contains a complete formalization, checked by the kernel of Lean 4, of the paper
 
 > M. Brescia, *Complete existentially closed groups at successor cardinals*,
 > [arXiv:2612.00501](https://arxiv.org/abs/2612.00501).
 
-The statements are those of version 1, with a few small changes which are listed in [docs/BLOCKERS.md](docs/BLOCKERS.md).
+The statements are those of version 2 of the paper. The few differences from version 1 are listed in
+[docs/BLOCKERS.md](docs/BLOCKERS.md).
 
 A group is *complete* if its center is trivial and all its automorphisms are inner. The two main theorems do not
 need additional hypotheses such as CH, GCH or ◇:
@@ -127,8 +129,9 @@ statements.
 
 ## Citation
 
-The data for a citation of this repository are in [`CITATION.cff`](CITATION.cff); GitHub shows them under "Cite this
-repository". Please cite the paper too.
+The repository is archived on Zenodo, with DOI [10.5281/zenodo.25834860](https://doi.org/10.5281/zenodo.25834860) for all its
+versions. The data for a citation are in [`CITATION.cff`](CITATION.cff); GitHub shows them under "Cite this repository".
+Please cite the paper too.
 
 ## License
 

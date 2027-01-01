@@ -73,8 +73,7 @@ if the element lies in `A c d A` or in `A d⁻¹ c⁻¹ A` (`startsWith_of_mem`;
 
 ## 5. Hypotheses which are not needed
 
-The first two are in version 1 on arXiv, and the author has approved their removal
-([BLOCKERS.md](BLOCKERS.md)).
+The first two were in version 1 of the paper, and have been removed in version 2 ([BLOCKERS.md](BLOCKERS.md)).
 
 * **Regularity of `χ`** in Lemmas 4.4 and 4.6 and in Propositions 4.5 and 4.7. At the stage `i` of the recursive
   constructions the elements already chosen are indexed by a proper initial segment of a well-ordered set of type

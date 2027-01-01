@@ -10,8 +10,8 @@ hypotheses, vacuous or different definitions, lost cases, assumed objects, false
 **After the audits the author has compared the statements with the paper, and found that they agree.** A reader who
 wants to do the same has to read [`lean/Challenge/Main.lean`](../lean/Challenge/Main.lean) with [STATEMENTS.md](STATEMENTS.md).
 
-The audits concern version 1 of the paper on arXiv. The small changes made afterwards, some of them because of the audits, are listed
-in [BLOCKERS.md](BLOCKERS.md).
+The audits concern version 1 of the paper on arXiv. The small changes made in version 2, some of them because of the
+audits, are listed in [BLOCKERS.md](BLOCKERS.md).
 
 ## Methods
 

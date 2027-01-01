@@ -4,8 +4,8 @@ Goal: a complete, kernel-checked Lean 4 formalization of
 
 > M. Brescia, *Complete existentially closed groups at successor cardinals*, arXiv:2612.00501.
 
-The mathematical source is version 1 on arXiv, with the changes listed in `docs/BLOCKERS.md`. The paper is not in this
-repository.
+The mathematical source is version 2 on arXiv; the changes from version 1 are listed in `docs/BLOCKERS.md`. The paper
+is not in this repository.
 The Lean project is in `lean/`. Documentation is in `docs/`.
 
 ## The contract (essential points of the author's mission statement)

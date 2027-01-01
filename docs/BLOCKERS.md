@@ -3,8 +3,8 @@
 **No open obstruction.** Every numbered result of the paper is proved in Lean.
 
 **No gap was found in the paper.** Every proof of the paper could be carried out, or replaced by another proof of
-the same statement. The formalization suggested some small changes of the text, which are listed at the end. The differences between the proofs are described in
-[NEW_MATHEMATICS.md](NEW_MATHEMATICS.md).
+the same statement. The formalization suggested some small changes of the text, which are listed at the end. The
+differences between the proofs are described in [NEW_MATHEMATICS.md](NEW_MATHEMATICS.md).
 
 The following points required a decision. None of them changes the meaning of a statement.
 
@@ -17,10 +17,10 @@ The following points required a decision. None of them changes the meaning of a 
 | Proposition 2.2 of the paper uses `2^μ ≤ λ`, quoted from another article. | Another proof, which does not need it. The inequality is then a corollary. |
 | The introduction asserts more than the numbered results: lower bounds for the cardinality of `κ`-existentially closed groups, a lower bound for the cardinality of a complete `ℵ₁`-existentially closed group, the role of the five elements in further overgroups. | These assertions are formalized too, with the theorems from the literature on which they depend (`Paper/Introduction.lean`, `rigid_extension_determines`). |
 
-## Changes with respect to version 1 on arXiv
+## Changes from version 1 to version 2 of the paper
 
-The formalized statements are those of [arXiv:2612.00501v1](https://arxiv.org/abs/2612.00501v1) with the following
-changes, which the author has approved.
+The formalized statements are those of [version 2](https://arxiv.org/abs/2612.00501v2). They differ from those of
+[version 1](https://arxiv.org/abs/2612.00501v1), with which the formalization began, in the following points.
 
 | Place | Change | Reason |
 |---|---|---|

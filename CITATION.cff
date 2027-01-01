@@ -3,6 +3,8 @@ message: "If you use this formalization, please cite it as below, together with 
 type: software
 title: "Complete existentially closed groups at successor cardinals: a formalization in Lean 4"
 version: 1.0.0
+date-released: "2026-12-31"
+doi: 10.5281/zenodo.25834860
 authors:
   - family-names: Brescia
     given-names: Mattia

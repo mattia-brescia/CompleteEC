@@ -1,8 +1,8 @@
 # Statement contract
 
 This file says which Lean declaration states each numbered result of the paper, and what has been changed in the
-wording. The source is [arXiv:2612.00501v1](https://arxiv.org/abs/2612.00501v1), with the few changes listed in
-[BLOCKERS.md](BLOCKERS.md); the labels are those of its LaTeX source.
+wording. The source is [arXiv:2612.00501v2](https://arxiv.org/abs/2612.00501v2); the labels are those of its
+LaTeX source. The changes from version 1 are listed in [BLOCKERS.md](BLOCKERS.md).
 
 The exact Lean statements, with all the definitions on which they depend, are in `lean/Challenge/Main.lean`, a file
 which imports only Mathlib. The library proves theorems with the same names, and `scripts/check_proofs.sh`, the last

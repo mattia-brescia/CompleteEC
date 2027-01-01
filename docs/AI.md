@@ -19,8 +19,9 @@ detail:
 
 No Lean code, statement or line of documentation was written by a human being. The author has compared the formal
 statements with the paper, and found that they agree. This is the only thing which has to be checked by reading:
-it concerns the definitions, about 230 lines, and the statements, which are collected in `lean/Challenge/Main.lean` and compared with the paper in [STATEMENTS.md](STATEMENTS.md). The proofs are checked by
-the kernel of Lean and by five other checkers ([VERIFY.md](VERIFY.md)): for them it does not matter who wrote them.
+it concerns the definitions, about 230 lines, and the statements, which are collected in `lean/Challenge/Main.lean`
+and compared with the paper in [STATEMENTS.md](STATEMENTS.md). The proofs are checked by the kernel of Lean and by
+five other checkers ([VERIFY.md](VERIFY.md)): for them it does not matter who wrote them.
 
 The new arguments in [NEW_MATHEMATICS.md](NEW_MATHEMATICS.md) (the count of commuting elements which replaces the
 action on the tree in Lemma 3.2, the coding of functions by pairs of elements in Proposition 2.2, the ambient group
